@@ -1,24 +1,24 @@
 {
   "xi": 0.0018,
   "ridge": 2.0,
-  "home_advantage": 0.1968,
-  "rho": -0.0369,
-  "trained_on_matches": 10063,
+  "home_advantage": 0.1925,
+  "rho": -0.0344,
+  "trained_on_matches": 10071,
   "bridge_matches": 378,
   "converged": true,
   "league_levels": {
-    "austrian-bundesliga": -0.477,
-    "belgian-pro-league": -0.211,
-    "bundesliga": 0.268,
-    "eredivisie": -0.283,
-    "greek-super-league": -0.409,
-    "la-liga": 0.305,
+    "austrian-bundesliga": -0.478,
+    "belgian-pro-league": -0.208,
+    "bundesliga": 0.267,
+    "eredivisie": -0.293,
+    "greek-super-league": -0.411,
+    "la-liga": 0.314,
     "ligue-1": 0.597,
     "premier-league": 0.823,
-    "primeira-liga": -0.139,
-    "scottish-premiership": -0.393,
-    "serie-a": 0.178,
-    "turkish-super-lig": -0.206,
-    "unknown": -0.053
+    "primeira-liga": -0.141,
+    "scottish-premiership": -0.389,
+    "serie-a": 0.177,
+    "turkish-super-lig": -0.207,
+    "unknown": -0.052
   }
 }
