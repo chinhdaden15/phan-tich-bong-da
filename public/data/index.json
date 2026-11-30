@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:58:18+00:00",
+  "generated_at": "2026-11-30T10:31:48+00:00",
   "refresh": {
     "interval_hours": 3,
     "minute_utc": 5,
@@ -47,18 +47,18 @@
       "id": "la-liga",
       "name": "La Liga",
       "season": 2026,
-      "fixtures": 30,
+      "fixtures": 20,
       "teams": 20,
-      "history": 56,
+      "history": 58,
       "accuracy": {
-        "matches": 56,
-        "top_pick_correct": 30,
-        "top_pick_accuracy": 0.5357,
-        "mean_brier": 0.5414,
+        "matches": 58,
+        "top_pick_correct": 31,
+        "top_pick_accuracy": 0.5345,
+        "mean_brier": 0.5477,
         "score_exact": {
-          "checked": 56,
+          "checked": 58,
           "correct": 13,
-          "accuracy": 0.2321
+          "accuracy": 0.2241
         },
         "by_signal_strength": {
           "rõ": {
@@ -72,9 +72,9 @@
             "accuracy": 0.7895
           },
           "mơ hồ": {
-            "matches": 32,
-            "correct": 20,
-            "accuracy": 0.625
+            "matches": 34,
+            "correct": 22,
+            "accuracy": 0.6471
           }
         }
       },
@@ -173,6 +173,5 @@
       "configured": true,
       "purpose": "kết quả và lịch, không cần key"
     }
-  },
-  "last_light_refresh": "2026-11-29T23:58:18+00:00"
+  }
 }
