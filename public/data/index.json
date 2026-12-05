@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:19:24+00:00",
+  "generated_at": "2026-12-05T23:28:28+00:00",
   "refresh": {
     "interval_hours": 3,
     "minute_utc": 5,
@@ -12,36 +12,36 @@
       "season": 2026,
       "fixtures": 20,
       "teams": 20,
-      "history": 51,
+      "history": 58,
       "accuracy": {
-        "matches": 51,
-        "top_pick_correct": 23,
-        "top_pick_accuracy": 0.451,
-        "mean_brier": 0.6152,
+        "matches": 58,
+        "top_pick_correct": 25,
+        "top_pick_accuracy": 0.431,
+        "mean_brier": 0.6292,
         "score_exact": {
-          "checked": 51,
-          "correct": 7,
-          "accuracy": 0.1373
+          "checked": 58,
+          "correct": 8,
+          "accuracy": 0.1379
         },
         "by_signal_strength": {
           "rõ": {
-            "matches": 7,
-            "correct": 4,
-            "accuracy": 0.5714
+            "matches": 8,
+            "correct": 5,
+            "accuracy": 0.625
           },
           "vừa": {
-            "matches": 12,
+            "matches": 14,
             "correct": 7,
-            "accuracy": 0.5833
+            "accuracy": 0.5
           },
           "mơ hồ": {
-            "matches": 32,
-            "correct": 16,
-            "accuracy": 0.5
+            "matches": 36,
+            "correct": 19,
+            "accuracy": 0.5278
           }
         }
       },
-      "next_fixture_utc": "2026-12-05T15:00:00Z"
+      "next_fixture_utc": "2026-12-12T15:00:00Z"
     },
     {
       "id": "la-liga",
@@ -173,6 +173,5 @@
       "configured": true,
       "purpose": "kết quả và lịch, không cần key"
     }
-  },
-  "last_light_refresh": "2026-12-05T20:19:24+00:00"
+  }
 }
