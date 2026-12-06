@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:42:41+00:00",
+  "generated_at": "2026-12-06T18:11:36+00:00",
   "refresh": {
     "interval_hours": 3,
     "minute_utc": 5,
@@ -49,16 +49,16 @@
       "season": 2026,
       "fixtures": 30,
       "teams": 20,
-      "history": 58,
+      "history": 60,
       "accuracy": {
-        "matches": 58,
-        "top_pick_correct": 31,
-        "top_pick_accuracy": 0.5345,
-        "mean_brier": 0.5477,
+        "matches": 60,
+        "top_pick_correct": 32,
+        "top_pick_accuracy": 0.5333,
+        "mean_brier": 0.5541,
         "score_exact": {
-          "checked": 58,
+          "checked": 60,
           "correct": 13,
-          "accuracy": 0.2241
+          "accuracy": 0.2167
         },
         "by_signal_strength": {
           "rõ": {
@@ -67,14 +67,14 @@
             "accuracy": 0.8
           },
           "vừa": {
-            "matches": 19,
+            "matches": 20,
             "correct": 15,
-            "accuracy": 0.7895
+            "accuracy": 0.75
           },
           "mơ hồ": {
-            "matches": 34,
-            "correct": 22,
-            "accuracy": 0.6471
+            "matches": 35,
+            "correct": 23,
+            "accuracy": 0.6571
           }
         }
       },
@@ -173,6 +173,5 @@
       "configured": true,
       "purpose": "kết quả và lịch, không cần key"
     }
-  },
-  "last_light_refresh": "2026-12-06T11:42:41+00:00"
+  }
 }
