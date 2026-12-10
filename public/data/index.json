@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:36:16+00:00",
+  "generated_at": "2026-12-10T07:07:31+00:00",
   "refresh": {
     "interval_hours": 3,
     "minute_utc": 5,
@@ -86,36 +86,36 @@
       "season": 2026,
       "fixtures": 9,
       "teams": 36,
-      "history": 83,
+      "history": 92,
       "accuracy": {
-        "matches": 83,
-        "top_pick_correct": 57,
-        "top_pick_accuracy": 0.6867,
-        "mean_brier": 0.4629,
+        "matches": 92,
+        "top_pick_correct": 59,
+        "top_pick_accuracy": 0.6413,
+        "mean_brier": 0.491,
         "score_exact": {
-          "checked": 83,
-          "correct": 7,
-          "accuracy": 0.0843
+          "checked": 92,
+          "correct": 8,
+          "accuracy": 0.087
         },
         "by_signal_strength": {
           "rõ": {
-            "matches": 3,
+            "matches": 4,
             "correct": 3,
-            "accuracy": 1.0
+            "accuracy": 0.75
           },
           "vừa": {
-            "matches": 48,
-            "correct": 38,
-            "accuracy": 0.7917
+            "matches": 51,
+            "correct": 40,
+            "accuracy": 0.7843
           },
           "mơ hồ": {
-            "matches": 32,
-            "correct": 22,
-            "accuracy": 0.6875
+            "matches": 37,
+            "correct": 24,
+            "accuracy": 0.6486
           }
         }
       },
-      "next_fixture_utc": "2026-12-09T17:45:00Z"
+      "next_fixture_utc": "2027-01-19T17:45:00Z"
     },
     {
       "id": "nations-league",
@@ -173,6 +173,5 @@
       "configured": true,
       "purpose": "kết quả và lịch, không cần key"
     }
-  },
-  "last_light_refresh": "2026-12-09T20:36:16+00:00"
+  }
 }
