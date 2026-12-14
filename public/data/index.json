@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:19:31+00:00",
+  "generated_at": "2026-12-14T07:12:10+00:00",
   "refresh": {
     "interval_hours": 3,
     "minute_utc": 5,
@@ -10,7 +10,7 @@
       "id": "premier-league",
       "name": "Ngoại hạng Anh",
       "season": 2026,
-      "fixtures": 18,
+      "fixtures": 20,
       "teams": 20,
       "history": 62,
       "accuracy": {
@@ -47,18 +47,18 @@
       "id": "la-liga",
       "name": "La Liga",
       "season": 2026,
-      "fixtures": 20,
+      "fixtures": 10,
       "teams": 20,
-      "history": 62,
+      "history": 66,
       "accuracy": {
-        "matches": 62,
-        "top_pick_correct": 32,
-        "top_pick_accuracy": 0.5161,
-        "mean_brier": 0.5678,
+        "matches": 66,
+        "top_pick_correct": 34,
+        "top_pick_accuracy": 0.5152,
+        "mean_brier": 0.5615,
         "score_exact": {
-          "checked": 62,
-          "correct": 13,
-          "accuracy": 0.2097
+          "checked": 66,
+          "correct": 14,
+          "accuracy": 0.2121
         },
         "by_signal_strength": {
           "rõ": {
@@ -67,14 +67,14 @@
             "accuracy": 0.6667
           },
           "vừa": {
-            "matches": 21,
-            "correct": 15,
-            "accuracy": 0.7143
+            "matches": 22,
+            "correct": 16,
+            "accuracy": 0.7273
           },
           "mơ hồ": {
-            "matches": 35,
-            "correct": 23,
-            "accuracy": 0.6571
+            "matches": 38,
+            "correct": 25,
+            "accuracy": 0.6579
           }
         }
       },
@@ -173,6 +173,5 @@
       "configured": true,
       "purpose": "kết quả và lịch, không cần key"
     }
-  },
-  "last_light_refresh": "2026-12-13T21:19:31+00:00"
+  }
 }
