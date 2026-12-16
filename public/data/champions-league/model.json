@@ -7,7 +7,7 @@
   "bridge_matches": 378,
   "converged": true,
   "league_levels": {
-    "austrian-bundesliga": -0.483,
+    "austrian-bundesliga": -0.482,
     "belgian-pro-league": -0.208,
     "bundesliga": 0.299,
     "eredivisie": -0.294,
@@ -17,7 +17,7 @@
     "premier-league": 0.827,
     "primeira-liga": -0.175,
     "scottish-premiership": -0.396,
-    "serie-a": 0.161,
+    "serie-a": 0.16,
     "turkish-super-lig": -0.218,
     "unknown": -0.051
   }
