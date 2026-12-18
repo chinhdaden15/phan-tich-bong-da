@@ -2,7 +2,7 @@
   "xi": 0.0018,
   "ridge": 2.0,
   "home_advantage": 0.177,
-  "rho": -0.1005,
+  "rho": -0.1006,
   "trained_on_matches": 2010,
   "converged": true
 }
