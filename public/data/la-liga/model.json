@@ -1,8 +1,8 @@
 {
   "xi": 0.0018,
   "ridge": 2.0,
-  "home_advantage": 0.2437,
-  "rho": -0.035,
-  "trained_on_matches": 2017,
+  "home_advantage": 0.2447,
+  "rho": -0.0315,
+  "trained_on_matches": 2020,
   "converged": true
 }
