@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:10:41+00:00",
+  "generated_at": "2026-12-22T22:24:54+00:00",
   "refresh": {
     "interval_hours": 3,
     "minute_utc": 5,
@@ -10,7 +10,7 @@
       "id": "premier-league",
       "name": "Ngoại hạng Anh",
       "season": 2026,
-      "fixtures": 30,
+      "fixtures": 35,
       "teams": 20,
       "history": 62,
       "accuracy": {
@@ -152,7 +152,7 @@
           }
         }
       },
-      "next_fixture_utc": "2027-03-25T19:45:00Z"
+      "next_fixture_utc": null
     }
   ],
   "model": {
