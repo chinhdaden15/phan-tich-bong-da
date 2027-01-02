@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:52:19+00:00",
+  "generated_at": "2027-01-02T08:23:56+00:00",
   "refresh": {
     "interval_hours": 3,
     "minute_utc": 5,
@@ -10,18 +10,18 @@
       "id": "premier-league",
       "name": "Ngoại hạng Anh",
       "season": 2026,
-      "fixtures": 20,
+      "fixtures": 19,
       "teams": 20,
-      "history": 76,
+      "history": 77,
       "accuracy": {
-        "matches": 76,
-        "top_pick_correct": 34,
-        "top_pick_accuracy": 0.4474,
-        "mean_brier": 0.6252,
+        "matches": 77,
+        "top_pick_correct": 35,
+        "top_pick_accuracy": 0.4545,
+        "mean_brier": 0.6216,
         "score_exact": {
-          "checked": 76,
+          "checked": 77,
           "correct": 11,
-          "accuracy": 0.1447
+          "accuracy": 0.1429
         },
         "by_signal_strength": {
           "rõ": {
@@ -30,9 +30,9 @@
             "accuracy": 0.625
           },
           "vừa": {
-            "matches": 21,
+            "matches": 22,
             "correct": 11,
-            "accuracy": 0.5238
+            "accuracy": 0.5
           },
           "mơ hồ": {
             "matches": 47,
@@ -41,7 +41,7 @@
           }
         }
       },
-      "next_fixture_utc": "2027-01-01T20:00:00Z"
+      "next_fixture_utc": "2027-01-02T12:30:00Z"
     },
     {
       "id": "la-liga",
@@ -173,6 +173,5 @@
       "configured": true,
       "purpose": "kết quả và lịch, không cần key"
     }
-  },
-  "last_light_refresh": "2027-01-02T05:52:19+00:00"
+  }
 }
